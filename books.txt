@@ -1,0 +1,4 @@
+The Hobbit,J.R.R. Tolkien,George Allen & Unwin,1937,12.99
+Clean Code,Robert C. Martin,Prentice Hall,2008,29.99
+Effective Java,Joshua Bloch,Addison-Wesley,2018,39.50
+1984,George Orwell,Secker & Warburg,1949,9.99
